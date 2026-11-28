@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T00:49:47.715Z",
+  "generated": "2026-11-28T23:05:39.202Z",
   "conflicts": {
     "ukraine": [
       {
@@ -688,7 +688,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 32,
+        "count": 23,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-11-28"
       },
@@ -733,6 +733,14 @@
         "lastSeen": "2026-11-28"
       },
       {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 8,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-11-28"
+      },
+      {
         "name": "Bandar Abbas, Hormozgan, Iran",
         "lat": 27.1865,
         "lng": 56.2808,
@@ -757,20 +765,20 @@
         "lastSeen": "2026-11-24"
       },
       {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 6,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-11-28"
+      },
+      {
         "name": "Qeshm, Kordestan, Iran",
         "lat": 35.4421,
         "lng": 47.3506,
         "count": 5,
         "firstSeen": "2026-10-30",
         "lastSeen": "2026-11-19"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 5,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-28"
       },
       {
         "name": "Armenia",
@@ -805,11 +813,11 @@
         "lastSeen": "2026-11-24"
       },
       {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 3,
-        "firstSeen": "2026-08-28",
+        "name": "Baghdad, Baghdad, Iraq",
+        "lat": 33.3386,
+        "lng": 44.3939,
+        "count": 4,
+        "firstSeen": "2026-09-12",
         "lastSeen": "2026-11-28"
       },
       {
@@ -819,14 +827,6 @@
         "count": 3,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-11-28"
-      },
-      {
-        "name": "Baghdad, Baghdad, Iraq",
-        "lat": 33.3386,
-        "lng": 44.3939,
-        "count": 3,
-        "firstSeen": "2026-09-12",
-        "lastSeen": "2026-11-26"
       },
       {
         "name": "Doha, Ad Daw?Ah, Qatar",
@@ -864,6 +864,14 @@
         "name": "Persian Gulf, Oceans (General), Oceans",
         "lat": 27,
         "lng": 51,
+        "count": 3,
+        "firstSeen": "2026-11-28",
+        "lastSeen": "2026-11-28"
+      },
+      {
+        "name": "Kurdistan, Khuzestan, Iran",
+        "lat": 30.6693,
+        "lng": 50.2055,
         "count": 3,
         "firstSeen": "2026-11-28",
         "lastSeen": "2026-11-28"
