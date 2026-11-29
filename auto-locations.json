@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T23:05:39.202Z",
+  "generated": "2026-11-29T04:29:54.461Z",
   "conflicts": {
     "ukraine": [
       {
@@ -688,9 +688,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 23,
+        "count": 18,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-28"
+        "lastSeen": "2026-11-29"
       },
       {
         "name": "Musandam Peninsula, Musandam, Oman",
@@ -730,14 +730,6 @@
         "lng": 57.7939,
         "count": 8,
         "firstSeen": "2026-09-01",
-        "lastSeen": "2026-11-28"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 8,
-        "firstSeen": "2026-08-28",
         "lastSeen": "2026-11-28"
       },
       {
@@ -819,6 +811,14 @@
         "count": 4,
         "firstSeen": "2026-09-12",
         "lastSeen": "2026-11-28"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 3,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-11-29"
       },
       {
         "name": "Bahrain",
