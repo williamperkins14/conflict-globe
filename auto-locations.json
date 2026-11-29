@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T04:29:54.461Z",
+  "generated": "2026-11-29T14:43:59.920Z",
   "conflicts": {
     "ukraine": [
       {
@@ -688,7 +688,15 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 18,
+        "count": 105,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-11-29"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 33,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-11-29"
       },
@@ -701,20 +709,20 @@
         "lastSeen": "2026-11-21"
       },
       {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 9,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-26"
-      },
-      {
         "name": "Qatari",
         "lat": 25.5,
         "lng": 51.25,
-        "count": 9,
+        "count": 15,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-28"
+        "lastSeen": "2026-11-29"
+      },
+      {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 11,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-11-29"
       },
       {
         "name": "Dubai, Dubayy, United Arab Emirates",
@@ -755,14 +763,6 @@
         "count": 6,
         "firstSeen": "2026-11-24",
         "lastSeen": "2026-11-24"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 6,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-28"
       },
       {
         "name": "Qeshm, Kordestan, Iran",
@@ -813,9 +813,9 @@
         "lastSeen": "2026-11-28"
       },
       {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
         "count": 3,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-11-29"
