@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T08:03:19.820Z",
+  "generated": "2026-12-03T14:05:30.586Z",
   "conflicts": {
     "ukraine": [
       {
@@ -640,20 +640,12 @@
     ],
     "sudan": [
       {
-        "name": "Ethiopians",
-        "lat": 8,
-        "lng": 38,
-        "count": 9,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-25"
-      },
-      {
         "name": "Sudan",
         "lat": 16,
         "lng": 30,
-        "count": 4,
+        "count": 10,
         "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-01"
+        "lastSeen": "2026-12-03"
       },
       {
         "name": "South Sudan",
@@ -662,6 +654,14 @@
         "count": 4,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-11-23"
+      },
+      {
+        "name": "Ethiopians",
+        "lat": 8,
+        "lng": 38,
+        "count": 3,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-03"
       },
       {
         "name": "Eritrea",
@@ -678,9 +678,9 @@
         "name": "Haitian",
         "lat": 19,
         "lng": -72.4167,
-        "count": 4,
+        "count": 3,
         "firstSeen": "2026-09-02",
-        "lastSeen": "2026-11-23"
+        "lastSeen": "2026-12-03"
       }
     ],
     "iran": [
@@ -688,9 +688,17 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 46,
+        "count": 47,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-01"
+        "lastSeen": "2026-12-03"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 16,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-03"
       },
       {
         "name": "Musandam Peninsula, Musandam, Oman",
@@ -699,14 +707,6 @@
         "count": 15,
         "firstSeen": "2026-11-21",
         "lastSeen": "2026-11-21"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 13,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-01"
       },
       {
         "name": "Gulf Of Oman, Iran (General), Iran",
@@ -720,9 +720,9 @@
         "name": "Iraq",
         "lat": 33,
         "lng": 44,
-        "count": 8,
+        "count": 7,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-01"
+        "lastSeen": "2026-12-03"
       },
       {
         "name": "Bandar Abbas, Hormozgan, Iran",
@@ -749,28 +749,28 @@
         "lastSeen": "2026-11-24"
       },
       {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 5,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-01"
-      },
-      {
-        "name": "Qeshm, Kordestan, Iran",
-        "lat": 35.4421,
-        "lng": 47.3506,
-        "count": 5,
-        "firstSeen": "2026-10-30",
-        "lastSeen": "2026-11-19"
-      },
-      {
         "name": "Ayyub, Khorasan-E Shemali, Iran",
         "lat": 37.8879,
         "lng": 57.3904,
         "count": 5,
         "firstSeen": "2026-12-01",
         "lastSeen": "2026-12-01"
+      },
+      {
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 5,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-03"
+      },
+      {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 4,
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2026-12-03"
       },
       {
         "name": "Armenia",
@@ -808,17 +808,9 @@
         "name": "Kuwait",
         "lat": 29.5,
         "lng": 47.75,
-        "count": 4,
+        "count": 3,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-29"
-      },
-      {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-01"
+        "lastSeen": "2026-12-03"
       },
       {
         "name": "Baghdad, Baghdad, Iraq",
@@ -843,22 +835,6 @@
         "count": 3,
         "firstSeen": "2026-09-03",
         "lastSeen": "2026-12-01"
-      },
-      {
-        "name": "Ali Al Salem Air Base, Kuwait (General), Kuwait",
-        "lat": 29.35,
-        "lng": 47.5211,
-        "count": 3,
-        "firstSeen": "2026-11-19",
-        "lastSeen": "2026-11-19"
-      },
-      {
-        "name": "Sardasht, Khuzestan, Iran",
-        "lat": 31.3949,
-        "lng": 49.878,
-        "count": 3,
-        "firstSeen": "2026-11-19",
-        "lastSeen": "2026-11-19"
       },
       {
         "name": "Ras Tanura, Ash Sharqiyah, Saudi Arabia",
