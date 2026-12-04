@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T14:05:30.586Z",
+  "generated": "2026-12-04T20:03:26.994Z",
   "conflicts": {
     "ukraine": [
       {
@@ -643,25 +643,25 @@
         "name": "Sudan",
         "lat": 16,
         "lng": 30,
-        "count": 10,
+        "count": 6,
         "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-03"
-      },
-      {
-        "name": "South Sudan",
-        "lat": 8,
-        "lng": 30,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-11-23"
+        "lastSeen": "2026-12-04"
       },
       {
         "name": "Ethiopians",
         "lat": 8,
         "lng": 38,
+        "count": 5,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-04"
+      },
+      {
+        "name": "South Sudan",
+        "lat": 8,
+        "lng": 30,
         "count": 3,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-03"
+        "lastSeen": "2026-12-04"
       },
       {
         "name": "Eritrea",
@@ -688,17 +688,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 47,
+        "count": 82,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-03"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 16,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-03"
+        "lastSeen": "2026-12-04"
       },
       {
         "name": "Musandam Peninsula, Musandam, Oman",
@@ -709,20 +701,20 @@
         "lastSeen": "2026-11-21"
       },
       {
-        "name": "Gulf Of Oman, Iran (General), Iran",
-        "lat": 25.4489,
-        "lng": 57.7939,
-        "count": 8,
-        "firstSeen": "2026-09-01",
-        "lastSeen": "2026-11-28"
-      },
-      {
         "name": "Iraq",
         "lat": 33,
         "lng": 44,
-        "count": 7,
+        "count": 14,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-03"
+        "lastSeen": "2026-12-04"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 12,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-04"
       },
       {
         "name": "Bandar Abbas, Hormozgan, Iran",
@@ -741,6 +733,14 @@
         "lastSeen": "2026-11-23"
       },
       {
+        "name": "Gulf Of Oman, Iran (General), Iran",
+        "lat": 25.4489,
+        "lng": 57.7939,
+        "count": 6,
+        "firstSeen": "2026-09-01",
+        "lastSeen": "2026-12-04"
+      },
+      {
         "name": "Ras Al Khaimah, Ra's Al Khaymah, United Arab Emirates",
         "lat": 25.7895,
         "lng": 55.9432,
@@ -757,12 +757,12 @@
         "lastSeen": "2026-12-01"
       },
       {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
+        "name": "Baghdad, Baghdad, Iraq",
+        "lat": 33.3386,
+        "lng": 44.3939,
         "count": 5,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-03"
+        "firstSeen": "2026-09-12",
+        "lastSeen": "2026-12-04"
       },
       {
         "name": "Dubai, Dubayy, United Arab Emirates",
@@ -805,20 +805,20 @@
         "lastSeen": "2026-11-24"
       },
       {
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 3,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-04"
+      },
+      {
         "name": "Kuwait",
         "lat": 29.5,
         "lng": 47.75,
         "count": 3,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-03"
-      },
-      {
-        "name": "Baghdad, Baghdad, Iraq",
-        "lat": 33.3386,
-        "lng": 44.3939,
-        "count": 3,
-        "firstSeen": "2026-09-12",
-        "lastSeen": "2026-12-01"
       },
       {
         "name": "Bahrain",
