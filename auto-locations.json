@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T05:05:56.067Z",
+  "generated": "2026-12-05T14:52:36.401Z",
   "conflicts": {
     "ukraine": [
       {
@@ -678,9 +678,9 @@
         "name": "Haitian",
         "lat": 19,
         "lng": -72.4167,
-        "count": 3,
+        "count": 5,
         "firstSeen": "2026-09-02",
-        "lastSeen": "2026-12-03"
+        "lastSeen": "2026-12-05"
       }
     ],
     "iran": [
@@ -688,8 +688,40 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 58,
+        "count": 42,
         "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-05"
+      },
+      {
+        "name": "Doha, Ad Daw?Ah, Qatar",
+        "lat": 25.2867,
+        "lng": 51.5333,
+        "count": 27,
+        "firstSeen": "2026-09-03",
+        "lastSeen": "2026-12-05"
+      },
+      {
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 20,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-05"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 19,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-05"
+      },
+      {
+        "name": "Reko Diq, Balochistan, Pakistan",
+        "lat": 28.9764,
+        "lng": 62.4345,
+        "count": 8,
+        "firstSeen": "2026-12-05",
         "lastSeen": "2026-12-05"
       },
       {
@@ -709,14 +741,6 @@
         "lastSeen": "2026-11-23"
       },
       {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 6,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-05"
-      },
-      {
         "name": "Gulf Of Oman, Iran (General), Iran",
         "lat": 25.4489,
         "lng": 57.7939,
@@ -731,14 +755,6 @@
         "count": 6,
         "firstSeen": "2026-11-24",
         "lastSeen": "2026-11-24"
-      },
-      {
-        "name": "Reko Diq, Balochistan, Pakistan",
-        "lat": 28.9764,
-        "lng": 62.4345,
-        "count": 6,
-        "firstSeen": "2026-12-05",
-        "lastSeen": "2026-12-05"
       },
       {
         "name": "Ayyub, Khorasan-E Shemali, Iran",
@@ -757,14 +773,6 @@
         "lastSeen": "2026-12-04"
       },
       {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-05"
-      },
-      {
         "name": "Dubai, Dubayy, United Arab Emirates",
         "lat": 25.2522,
         "lng": 55.28,
@@ -781,18 +789,18 @@
         "lastSeen": "2026-11-24"
       },
       {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
         "count": 4,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-05"
       },
       {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 4,
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 3,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-05"
       },
@@ -803,14 +811,6 @@
         "count": 3,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-05"
-      },
-      {
-        "name": "Doha, Ad Daw?Ah, Qatar",
-        "lat": 25.2867,
-        "lng": 51.5333,
-        "count": 3,
-        "firstSeen": "2026-09-03",
-        "lastSeen": "2026-12-01"
       },
       {
         "name": "Ras Tanura, Ash Sharqiyah, Saudi Arabia",
