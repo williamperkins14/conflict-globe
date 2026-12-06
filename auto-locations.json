@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T04:45:47.433Z",
+  "generated": "2026-12-06T14:51:19.441Z",
   "conflicts": {
     "ukraine": [
       {
@@ -688,7 +688,23 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 46,
+        "count": 19,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-06"
+      },
+      {
+        "name": "Reko Diq, Balochistan, Pakistan",
+        "lat": 28.9764,
+        "lng": 62.4345,
+        "count": 8,
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-06"
+      },
+      {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 8,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-06"
       },
@@ -696,16 +712,8 @@
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
-        "count": 19,
+        "count": 7,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-05"
-      },
-      {
-        "name": "Doha, Ad Daw?Ah, Qatar",
-        "lat": 25.2867,
-        "lng": 51.5333,
-        "count": 8,
-        "firstSeen": "2026-09-03",
         "lastSeen": "2026-12-06"
       },
       {
@@ -749,6 +757,14 @@
         "lastSeen": "2026-11-24"
       },
       {
+        "name": "Doha, Ad Daw?Ah, Qatar",
+        "lat": 25.2867,
+        "lng": 51.5333,
+        "count": 5,
+        "firstSeen": "2026-09-03",
+        "lastSeen": "2026-12-06"
+      },
+      {
         "name": "Ayyub, Khorasan-E Shemali, Iran",
         "lat": 37.8879,
         "lng": 57.3904,
@@ -763,14 +779,6 @@
         "count": 5,
         "firstSeen": "2026-09-12",
         "lastSeen": "2026-12-04"
-      },
-      {
-        "name": "Reko Diq, Balochistan, Pakistan",
-        "lat": 28.9764,
-        "lng": 62.4345,
-        "count": 4,
-        "firstSeen": "2026-12-05",
-        "lastSeen": "2026-12-06"
       },
       {
         "name": "Dubai, Dubayy, United Arab Emirates",
@@ -795,14 +803,6 @@
         "count": 4,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-05"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 3,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-06"
       },
       {
         "name": "Bahrain",
