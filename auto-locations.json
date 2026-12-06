@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:52:36.401Z",
+  "generated": "2026-12-06T04:45:47.433Z",
   "conflicts": {
     "ukraine": [
       {
@@ -688,25 +688,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 42,
+        "count": 46,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-05"
-      },
-      {
-        "name": "Doha, Ad Daw?Ah, Qatar",
-        "lat": 25.2867,
-        "lng": 51.5333,
-        "count": 27,
-        "firstSeen": "2026-09-03",
-        "lastSeen": "2026-12-05"
-      },
-      {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
-        "count": 20,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-05"
+        "lastSeen": "2026-12-06"
       },
       {
         "name": "Saudi Arabia",
@@ -717,12 +701,20 @@
         "lastSeen": "2026-12-05"
       },
       {
-        "name": "Reko Diq, Balochistan, Pakistan",
-        "lat": 28.9764,
-        "lng": 62.4345,
+        "name": "Doha, Ad Daw?Ah, Qatar",
+        "lat": 25.2867,
+        "lng": 51.5333,
         "count": 8,
-        "firstSeen": "2026-12-05",
-        "lastSeen": "2026-12-05"
+        "firstSeen": "2026-09-03",
+        "lastSeen": "2026-12-06"
+      },
+      {
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 7,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-06"
       },
       {
         "name": "Bandar Abbas, Hormozgan, Iran",
@@ -773,6 +765,14 @@
         "lastSeen": "2026-12-04"
       },
       {
+        "name": "Reko Diq, Balochistan, Pakistan",
+        "lat": 28.9764,
+        "lng": 62.4345,
+        "count": 4,
+        "firstSeen": "2026-12-05",
+        "lastSeen": "2026-12-06"
+      },
+      {
         "name": "Dubai, Dubayy, United Arab Emirates",
         "lat": 25.2522,
         "lng": 55.28,
@@ -802,7 +802,7 @@
         "lng": 44,
         "count": 3,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-05"
+        "lastSeen": "2026-12-06"
       },
       {
         "name": "Bahrain",
@@ -835,6 +835,14 @@
         "count": 3,
         "firstSeen": "2026-11-28",
         "lastSeen": "2026-11-28"
+      },
+      {
+        "name": "Armenia",
+        "lat": 40,
+        "lng": 45,
+        "count": 3,
+        "firstSeen": "2026-12-06",
+        "lastSeen": "2026-12-06"
       }
     ]
   },
