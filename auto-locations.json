@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:49:50.873Z",
+  "generated": "2026-12-08T05:53:22.659Z",
   "conflicts": {
     "ukraine": [
       {
@@ -640,6 +640,14 @@
     ],
     "sudan": [
       {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 6,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-08"
+      },
+      {
         "name": "Ethiopians",
         "lat": 8,
         "lng": 38,
@@ -648,20 +656,12 @@
         "lastSeen": "2026-12-04"
       },
       {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 3,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-07"
-      },
-      {
         "name": "South Sudan",
         "lat": 8,
         "lng": 30,
-        "count": 3,
+        "count": 5,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-04"
+        "lastSeen": "2026-12-08"
       },
       {
         "name": "Eritrea",
@@ -688,9 +688,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 64,
+        "count": 34,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-07"
+        "lastSeen": "2026-12-08"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
@@ -733,22 +733,6 @@
         "lastSeen": "2026-12-05"
       },
       {
-        "name": "Ras Al Khaimah, Ra's Al Khaymah, United Arab Emirates",
-        "lat": 25.7895,
-        "lng": 55.9432,
-        "count": 6,
-        "firstSeen": "2026-11-24",
-        "lastSeen": "2026-11-24"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 5,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-07"
-      },
-      {
         "name": "Ayyub, Khorasan-E Shemali, Iran",
         "lat": 37.8879,
         "lng": 57.3904,
@@ -781,20 +765,28 @@
         "lastSeen": "2026-12-03"
       },
       {
-        "name": "Fujairah, Al Fujayrah, United Arab Emirates",
-        "lat": 25.1164,
-        "lng": 56.3414,
-        "count": 4,
-        "firstSeen": "2026-11-03",
-        "lastSeen": "2026-11-24"
-      },
-      {
         "name": "Kuwait",
         "lat": 29.5,
         "lng": 47.75,
         "count": 4,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-05"
+      },
+      {
+        "name": "Nimroz, Nimruz, Afghanistan",
+        "lat": 31,
+        "lng": 62.5,
+        "count": 4,
+        "firstSeen": "2026-12-08",
+        "lastSeen": "2026-12-08"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 3,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-08"
       },
       {
         "name": "Bahrain",
