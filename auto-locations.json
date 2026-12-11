@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T11:58:11.180Z",
+  "generated": "2026-12-11T05:13:51.764Z",
   "conflicts": {
     "ukraine": [
       {
@@ -661,7 +661,7 @@
         "lng": 30,
         "count": 3,
         "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-10"
+        "lastSeen": "2026-12-11"
       }
     ],
     "gaza": [],
@@ -680,9 +680,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 50,
+        "count": 38,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-10"
+        "lastSeen": "2026-12-11"
       },
       {
         "name": "Dubai, Dubayy, United Arab Emirates",
@@ -690,14 +690,6 @@
         "lng": 55.28,
         "count": 22,
         "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-10"
-      },
-      {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
-        "count": 17,
-        "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-10"
       },
       {
@@ -736,9 +728,9 @@
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
-        "count": 5,
+        "count": 6,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-10"
+        "lastSeen": "2026-12-11"
       },
       {
         "name": "Ayyub, Khorasan-E Shemali, Iran",
@@ -755,6 +747,14 @@
         "count": 5,
         "firstSeen": "2026-12-06",
         "lastSeen": "2026-12-10"
+      },
+      {
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 4,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-11"
       },
       {
         "name": "Doha, Ad Daw?Ah, Qatar",
