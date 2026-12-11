@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T05:13:51.764Z",
+  "generated": "2026-12-11T22:38:03.857Z",
   "conflicts": {
     "ukraine": [
       {
@@ -680,17 +680,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 38,
+        "count": 45,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-11"
-      },
-      {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 22,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-10"
       },
       {
         "name": "Iraq",
@@ -699,6 +691,14 @@
         "count": 16,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-09"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 9,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-11"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
@@ -725,11 +725,11 @@
         "lastSeen": "2026-12-05"
       },
       {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 6,
-        "firstSeen": "2026-08-28",
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 5,
+        "firstSeen": "2026-08-30",
         "lastSeen": "2026-12-11"
       },
       {
