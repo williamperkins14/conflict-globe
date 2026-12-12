@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T22:38:03.857Z",
+  "generated": "2026-12-12T12:54:05.935Z",
   "conflicts": {
     "ukraine": [
       {
@@ -680,9 +680,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 45,
+        "count": 20,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-12"
       },
       {
         "name": "Iraq",
@@ -693,14 +693,6 @@
         "lastSeen": "2026-12-09"
       },
       {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 9,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-11"
-      },
-      {
         "name": "Reko Diq, Balochistan, Pakistan",
         "lat": 28.9764,
         "lng": 62.4345,
@@ -709,12 +701,12 @@
         "lastSeen": "2026-12-07"
       },
       {
-        "name": "Bandar Abbas, Hormozgan, Iran",
-        "lat": 27.1865,
-        "lng": 56.2808,
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
         "count": 7,
-        "firstSeen": "2026-10-27",
-        "lastSeen": "2026-11-28"
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-12"
       },
       {
         "name": "Gulf Of Oman, Iran (General), Iran",
@@ -747,6 +739,14 @@
         "count": 5,
         "firstSeen": "2026-12-06",
         "lastSeen": "2026-12-10"
+      },
+      {
+        "name": "Khasab, Musandam, Oman",
+        "lat": 26.1799,
+        "lng": 56.2477,
+        "count": 5,
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-12"
       },
       {
         "name": "Qatari",
@@ -795,22 +795,6 @@
         "count": 3,
         "firstSeen": "2026-09-12",
         "lastSeen": "2026-12-09"
-      },
-      {
-        "name": "Persian Gulf, Oceans (General), Oceans",
-        "lat": 27,
-        "lng": 51,
-        "count": 3,
-        "firstSeen": "2026-11-28",
-        "lastSeen": "2026-11-28"
-      },
-      {
-        "name": "Kurdistan, Khuzestan, Iran",
-        "lat": 30.6693,
-        "lng": 50.2055,
-        "count": 3,
-        "firstSeen": "2026-11-28",
-        "lastSeen": "2026-11-28"
       },
       {
         "name": "Shahed, Fars, Iran",
