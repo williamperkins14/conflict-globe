@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:54:05.935Z",
+  "generated": "2026-12-13T07:11:28.237Z",
   "conflicts": {
     "ukraine": [
       {
@@ -661,7 +661,7 @@
         "lng": 30,
         "count": 3,
         "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-13"
       }
     ],
     "gaza": [],
@@ -680,9 +680,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 20,
+        "count": 25,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-12"
+        "lastSeen": "2026-12-13"
       },
       {
         "name": "Iraq",
@@ -701,28 +701,12 @@
         "lastSeen": "2026-12-07"
       },
       {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 7,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-12"
-      },
-      {
         "name": "Gulf Of Oman, Iran (General), Iran",
         "lat": 25.4489,
         "lng": 57.7939,
         "count": 6,
         "firstSeen": "2026-09-01",
         "lastSeen": "2026-12-05"
-      },
-      {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 5,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-11"
       },
       {
         "name": "Ayyub, Khorasan-E Shemali, Iran",
@@ -747,6 +731,22 @@
         "count": 5,
         "firstSeen": "2026-12-12",
         "lastSeen": "2026-12-12"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 4,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-13"
+      },
+      {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 4,
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2026-12-13"
       },
       {
         "name": "Qatari",
