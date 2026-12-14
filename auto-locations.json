@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T02:52:17.469Z",
+  "generated": "2026-12-14T23:51:17.667Z",
   "conflicts": {
     "ukraine": [
       {
@@ -659,9 +659,9 @@
         "name": "Sudan",
         "lat": 16,
         "lng": 30,
-        "count": 3,
+        "count": 4,
         "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-13"
+        "lastSeen": "2026-12-14"
       }
     ],
     "gaza": [],
@@ -680,23 +680,23 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 34,
+        "count": 54,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-14"
       },
       {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
         "count": 16,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-09"
+        "lastSeen": "2026-12-14"
       },
       {
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
-        "count": 16,
+        "count": 10,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-14"
       },
@@ -725,36 +725,12 @@
         "lastSeen": "2026-12-01"
       },
       {
-        "name": "Armenia",
-        "lat": 40,
-        "lng": 45,
-        "count": 5,
-        "firstSeen": "2026-12-06",
-        "lastSeen": "2026-12-10"
-      },
-      {
-        "name": "Khasab, Musandam, Oman",
-        "lat": 26.1799,
-        "lng": 56.2477,
-        "count": 5,
-        "firstSeen": "2026-12-12",
-        "lastSeen": "2026-12-12"
-      },
-      {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 4,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-13"
-      },
-      {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
         "count": 4,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-11"
+        "lastSeen": "2026-12-14"
       },
       {
         "name": "Doha, Ad Daw?Ah, Qatar",
@@ -763,14 +739,6 @@
         "count": 4,
         "firstSeen": "2026-09-03",
         "lastSeen": "2026-12-09"
-      },
-      {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-05"
       },
       {
         "name": "Nimroz, Nimruz, Afghanistan",
@@ -787,6 +755,38 @@
         "count": 4,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-08"
+      },
+      {
+        "name": "Armenia",
+        "lat": 40,
+        "lng": 45,
+        "count": 3,
+        "firstSeen": "2026-12-06",
+        "lastSeen": "2026-12-14"
+      },
+      {
+        "name": "Khasab, Musandam, Oman",
+        "lat": 26.1799,
+        "lng": 56.2477,
+        "count": 3,
+        "firstSeen": "2026-12-12",
+        "lastSeen": "2026-12-14"
+      },
+      {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 3,
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2026-12-14"
+      },
+      {
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
+        "count": 3,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-14"
       },
       {
         "name": "Baghdad, Baghdad, Iraq",
@@ -808,6 +808,22 @@
         "name": "Sepah, Ilam, Iran",
         "lat": 33.9037,
         "lng": 46.0696,
+        "count": 3,
+        "firstSeen": "2026-12-14",
+        "lastSeen": "2026-12-14"
+      },
+      {
+        "name": "Kuwait City, Kuwait (General), Kuwait",
+        "lat": 29.3697,
+        "lng": 47.9783,
+        "count": 3,
+        "firstSeen": "2026-12-14",
+        "lastSeen": "2026-12-14"
+      },
+      {
+        "name": "Ali Al Salem Air Base, Kuwait (General), Kuwait",
+        "lat": 29.35,
+        "lng": 47.5211,
         "count": 3,
         "firstSeen": "2026-12-14",
         "lastSeen": "2026-12-14"
