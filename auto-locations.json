@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T17:31:47.896Z",
+  "generated": "2026-12-16T20:33:55.761Z",
   "conflicts": {
     "ukraine": [
       {
@@ -640,12 +640,28 @@
     ],
     "sudan": [
       {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 13,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-16"
+      },
+      {
         "name": "Ethiopians",
         "lat": 8,
         "lng": 38,
-        "count": 5,
+        "count": 12,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-08"
+        "lastSeen": "2026-12-16"
+      },
+      {
+        "name": "Darfur, Gharb Darfur, Sudan",
+        "lat": 13.5,
+        "lng": 23.5,
+        "count": 7,
+        "firstSeen": "2026-12-16",
+        "lastSeen": "2026-12-16"
       },
       {
         "name": "South Sudan",
@@ -656,12 +672,12 @@
         "lastSeen": "2026-12-10"
       },
       {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
+        "name": "Tawila, Shamal Darfur, Sudan",
+        "lat": 13.5,
+        "lng": 24.9,
         "count": 4,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-14"
+        "firstSeen": "2026-12-16",
+        "lastSeen": "2026-12-16"
       }
     ],
     "gaza": [],
@@ -670,9 +686,9 @@
         "name": "Haitian",
         "lat": 19,
         "lng": -72.4167,
-        "count": 4,
+        "count": 9,
         "firstSeen": "2026-09-02",
-        "lastSeen": "2026-12-10"
+        "lastSeen": "2026-12-16"
       }
     ],
     "iran": [
@@ -680,9 +696,17 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 33,
+        "count": 51,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-15"
+        "lastSeen": "2026-12-16"
+      },
+      {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 10,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-16"
       },
       {
         "name": "Armenia",
@@ -690,14 +714,6 @@
         "lng": 45,
         "count": 9,
         "firstSeen": "2026-12-06",
-        "lastSeen": "2026-12-15"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 8,
-        "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-15"
       },
       {
@@ -709,20 +725,20 @@
         "lastSeen": "2026-12-07"
       },
       {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 7,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-16"
+      },
+      {
         "name": "Gulf Of Oman, Iran (General), Iran",
         "lat": 25.4489,
         "lng": 57.7939,
         "count": 6,
         "firstSeen": "2026-09-01",
         "lastSeen": "2026-12-05"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-14"
       },
       {
         "name": "Doha, Ad Daw?Ah, Qatar",
@@ -749,6 +765,14 @@
         "lastSeen": "2026-12-08"
       },
       {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 4,
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2026-12-16"
+      },
+      {
         "name": "Qatari",
         "lat": 25.5,
         "lng": 51.25,
@@ -765,14 +789,6 @@
         "lastSeen": "2026-12-14"
       },
       {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 3,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-14"
-      },
-      {
         "name": "Kuwait",
         "lat": 29.5,
         "lng": 47.75,
@@ -786,7 +802,7 @@
         "lng": 44.3939,
         "count": 3,
         "firstSeen": "2026-09-12",
-        "lastSeen": "2026-12-09"
+        "lastSeen": "2026-12-16"
       },
       {
         "name": "Shahed, Fars, Iran",
