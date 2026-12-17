@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T03:51:09.749Z",
+  "generated": "2026-12-17T12:03:20.609Z",
   "conflicts": {
     "ukraine": [
       {
@@ -651,7 +651,7 @@
         "name": "Sudan",
         "lat": 16,
         "lng": 30,
-        "count": 7,
+        "count": 9,
         "firstSeen": "2026-08-31",
         "lastSeen": "2026-12-17"
       },
@@ -696,7 +696,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 39,
+        "count": 27,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-17"
       },
@@ -704,9 +704,17 @@
         "name": "Iraq",
         "lat": 33,
         "lng": 44,
-        "count": 10,
+        "count": 11,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-16"
+        "lastSeen": "2026-12-17"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 9,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-17"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
@@ -715,14 +723,6 @@
         "count": 8,
         "firstSeen": "2026-12-05",
         "lastSeen": "2026-12-07"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 7,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-17"
       },
       {
         "name": "Armenia",
@@ -749,6 +749,14 @@
         "lastSeen": "2026-12-17"
       },
       {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 5,
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2026-12-17"
+      },
+      {
         "name": "Doha, Ad Daw?Ah, Qatar",
         "lat": 25.2867,
         "lng": 51.5333,
@@ -763,14 +771,6 @@
         "count": 4,
         "firstSeen": "2026-12-08",
         "lastSeen": "2026-12-08"
-      },
-      {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 4,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-16"
       },
       {
         "name": "Qatari",
@@ -835,6 +835,14 @@
         "count": 3,
         "firstSeen": "2026-12-14",
         "lastSeen": "2026-12-14"
+      },
+      {
+        "name": "Fujairah, Al Fujayrah, United Arab Emirates",
+        "lat": 25.1164,
+        "lng": 56.3414,
+        "count": 3,
+        "firstSeen": "2026-12-17",
+        "lastSeen": "2026-12-17"
       }
     ]
   },
