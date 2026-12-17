@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:33:55.761Z",
+  "generated": "2026-12-17T03:51:09.749Z",
   "conflicts": {
     "ukraine": [
       {
@@ -640,20 +640,20 @@
     ],
     "sudan": [
       {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 13,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-16"
-      },
-      {
         "name": "Ethiopians",
         "lat": 8,
         "lng": 38,
         "count": 12,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-16"
+      },
+      {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 7,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-17"
       },
       {
         "name": "Darfur, Gharb Darfur, Sudan",
@@ -686,9 +686,9 @@
         "name": "Haitian",
         "lat": 19,
         "lng": -72.4167,
-        "count": 9,
+        "count": 5,
         "firstSeen": "2026-09-02",
-        "lastSeen": "2026-12-16"
+        "lastSeen": "2026-12-17"
       }
     ],
     "iran": [
@@ -696,9 +696,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 51,
+        "count": 39,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-16"
+        "lastSeen": "2026-12-17"
       },
       {
         "name": "Iraq",
@@ -707,14 +707,6 @@
         "count": 10,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-16"
-      },
-      {
-        "name": "Armenia",
-        "lat": 40,
-        "lng": 45,
-        "count": 9,
-        "firstSeen": "2026-12-06",
-        "lastSeen": "2026-12-15"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
@@ -730,7 +722,15 @@
         "lng": 45,
         "count": 7,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-16"
+        "lastSeen": "2026-12-17"
+      },
+      {
+        "name": "Armenia",
+        "lat": 40,
+        "lng": 45,
+        "count": 6,
+        "firstSeen": "2026-12-06",
+        "lastSeen": "2026-12-17"
       },
       {
         "name": "Gulf Of Oman, Iran (General), Iran",
@@ -739,6 +739,14 @@
         "count": 6,
         "firstSeen": "2026-09-01",
         "lastSeen": "2026-12-05"
+      },
+      {
+        "name": "Bahrain",
+        "lat": 26,
+        "lng": 50.5,
+        "count": 5,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-17"
       },
       {
         "name": "Doha, Ad Daw?Ah, Qatar",
@@ -754,14 +762,6 @@
         "lng": 62.5,
         "count": 4,
         "firstSeen": "2026-12-08",
-        "lastSeen": "2026-12-08"
-      },
-      {
-        "name": "Bahrain",
-        "lat": 26,
-        "lng": 50.5,
-        "count": 4,
-        "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-08"
       },
       {
