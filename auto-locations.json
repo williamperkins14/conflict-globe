@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T03:06:38.764Z",
+  "generated": "2026-12-18T21:25:16.026Z",
   "conflicts": {
     "ukraine": [
       {
@@ -696,7 +696,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 24,
+        "count": 21,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-18"
       },
@@ -725,20 +725,20 @@
         "lastSeen": "2026-12-05"
       },
       {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 6,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-18"
+      },
+      {
         "name": "Bahrain",
         "lat": 26,
         "lng": 50.5,
         "count": 5,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-17"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-18"
       },
       {
         "name": "Saudi Arabia",
@@ -802,7 +802,7 @@
         "lng": 44.3939,
         "count": 3,
         "firstSeen": "2026-09-12",
-        "lastSeen": "2026-12-16"
+        "lastSeen": "2026-12-18"
       },
       {
         "name": "Shahed, Fars, Iran",
