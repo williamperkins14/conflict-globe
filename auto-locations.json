@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:03:20.609Z",
+  "generated": "2026-12-18T03:06:38.764Z",
   "conflicts": {
     "ukraine": [
       {
@@ -696,25 +696,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 27,
+        "count": 24,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-17"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 11,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-17"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 9,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-17"
+        "lastSeen": "2026-12-18"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
@@ -749,12 +733,28 @@
         "lastSeen": "2026-12-17"
       },
       {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 4,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-18"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 4,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-18"
+      },
+      {
         "name": "Dubai, Dubayy, United Arab Emirates",
         "lat": 25.2522,
         "lng": 55.28,
-        "count": 5,
+        "count": 4,
         "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-17"
+        "lastSeen": "2026-12-18"
       },
       {
         "name": "Doha, Ad Daw?Ah, Qatar",
@@ -794,7 +794,7 @@
         "lng": 47.75,
         "count": 3,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-14"
+        "lastSeen": "2026-12-18"
       },
       {
         "name": "Baghdad, Baghdad, Iraq",
