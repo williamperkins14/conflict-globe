@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:12:59.889Z",
+  "generated": "2026-12-19T16:13:46.564Z",
   "conflicts": {
     "ukraine": [
       {
@@ -696,7 +696,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 15,
+        "count": 31,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-19"
       },
@@ -736,15 +736,15 @@
         "name": "Bahrain",
         "lat": 26,
         "lng": 50.5,
-        "count": 5,
+        "count": 4,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-17"
+        "lastSeen": "2026-12-19"
       },
       {
         "name": "Qatari",
         "lat": 25.5,
         "lng": 51.25,
-        "count": 5,
+        "count": 4,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-19"
       },
