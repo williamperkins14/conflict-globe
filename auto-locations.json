@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T03:00:06.537Z",
+  "generated": "2026-12-19T11:12:59.889Z",
   "conflicts": {
     "ukraine": [
       {
@@ -696,7 +696,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 53,
+        "count": 15,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-19"
       },
@@ -714,7 +714,7 @@
         "lng": 45,
         "count": 6,
         "firstSeen": "2026-12-06",
-        "lastSeen": "2026-12-17"
+        "lastSeen": "2026-12-19"
       },
       {
         "name": "Iraq",
