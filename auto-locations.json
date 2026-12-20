@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T11:21:30.601Z",
+  "generated": "2026-12-20T16:29:52.641Z",
   "conflicts": {
     "ukraine": [
       {
@@ -640,14 +640,6 @@
     ],
     "sudan": [
       {
-        "name": "Darfur, Gharb Darfur, Sudan",
-        "lat": 13.5,
-        "lng": 23.5,
-        "count": 7,
-        "firstSeen": "2026-12-16",
-        "lastSeen": "2026-12-16"
-      },
-      {
         "name": "Ethiopians",
         "lat": 8,
         "lng": 38,
@@ -661,7 +653,7 @@
         "lng": 30,
         "count": 5,
         "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-19"
+        "lastSeen": "2026-12-20"
       },
       {
         "name": "South Sudan",
@@ -678,6 +670,14 @@
         "count": 4,
         "firstSeen": "2026-12-16",
         "lastSeen": "2026-12-16"
+      },
+      {
+        "name": "Darfur, Gharb Darfur, Sudan",
+        "lat": 13.5,
+        "lng": 23.5,
+        "count": 3,
+        "firstSeen": "2026-12-16",
+        "lastSeen": "2026-12-20"
       }
     ],
     "gaza": [],
@@ -696,15 +696,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 49,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-20"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 11,
+        "count": 50,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-20"
       },
@@ -717,20 +709,28 @@
         "lastSeen": "2026-12-07"
       },
       {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 8,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-20"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 7,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-20"
+      },
+      {
         "name": "Armenia",
         "lat": 40,
         "lng": 45,
         "count": 6,
         "firstSeen": "2026-12-06",
         "lastSeen": "2026-12-19"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-20"
       },
       {
         "name": "Doha, Ad Daw?Ah, Qatar",
@@ -835,6 +835,14 @@
         "count": 3,
         "firstSeen": "2026-12-17",
         "lastSeen": "2026-12-17"
+      },
+      {
+        "name": "Safadasht, Esfahan, Iran",
+        "lat": 33.2745,
+        "lng": 50.3911,
+        "count": 3,
+        "firstSeen": "2026-12-20",
+        "lastSeen": "2026-12-20"
       }
     ]
   },
