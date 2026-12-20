@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T16:29:52.641Z",
+  "generated": "2026-12-20T20:54:52.935Z",
   "conflicts": {
     "ukraine": [
       {
@@ -696,7 +696,23 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 50,
+        "count": 44,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-20"
+      },
+      {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 16,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-20"
+      },
+      {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 12,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-20"
       },
@@ -707,22 +723,6 @@
         "count": 8,
         "firstSeen": "2026-12-05",
         "lastSeen": "2026-12-07"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 8,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-20"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 7,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-20"
       },
       {
         "name": "Armenia",
