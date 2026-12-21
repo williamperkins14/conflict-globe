@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:46:39.513Z",
+  "generated": "2026-12-21T23:54:15.138Z",
   "conflicts": {
     "ukraine": [
       {
@@ -648,14 +648,6 @@
         "lastSeen": "2026-12-20"
       },
       {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 4,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-21"
-      },
-      {
         "name": "South Sudan",
         "lat": 8,
         "lng": 30,
@@ -670,6 +662,14 @@
         "count": 4,
         "firstSeen": "2026-12-16",
         "lastSeen": "2026-12-16"
+      },
+      {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 3,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-21"
       },
       {
         "name": "Darfur, Gharb Darfur, Sudan",
@@ -696,7 +696,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 67,
+        "count": 41,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-21"
       },
@@ -715,14 +715,6 @@
         "count": 6,
         "firstSeen": "2026-12-06",
         "lastSeen": "2026-12-19"
-      },
-      {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 6,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-21"
       },
       {
         "name": "Saudi Arabia",
@@ -762,6 +754,14 @@
         "lng": 50.5,
         "count": 4,
         "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-21"
+      },
+      {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 3,
+        "firstSeen": "2026-08-30",
         "lastSeen": "2026-12-21"
       },
       {
