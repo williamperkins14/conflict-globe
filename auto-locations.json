@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T22:19:22.714Z",
+  "generated": "2026-12-25T12:48:24.860Z",
   "conflicts": {
     "ukraine": [
       {
@@ -643,9 +643,9 @@
         "name": "Sudan",
         "lat": 16,
         "lng": 30,
-        "count": 8,
+        "count": 12,
         "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-22"
+        "lastSeen": "2026-12-25"
       },
       {
         "name": "South Sudan",
@@ -659,9 +659,9 @@
         "name": "Ethiopians",
         "lat": 8,
         "lng": 38,
-        "count": 4,
+        "count": 5,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-22"
+        "lastSeen": "2026-12-25"
       },
       {
         "name": "Tawila, Shamal Darfur, Sudan",
@@ -696,9 +696,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 24,
+        "count": 19,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-24"
+        "lastSeen": "2026-12-25"
       },
       {
         "name": "Kuwait",
@@ -725,6 +725,14 @@
         "lastSeen": "2026-12-22"
       },
       {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 11,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-25"
+      },
+      {
         "name": "Dubai, Dubayy, United Arab Emirates",
         "lat": 25.2522,
         "lng": 55.28,
@@ -749,12 +757,20 @@
         "lastSeen": "2026-12-22"
       },
       {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 3,
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 5,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-24"
+        "lastSeen": "2026-12-25"
+      },
+      {
+        "name": "Armenia",
+        "lat": 40,
+        "lng": 45,
+        "count": 4,
+        "firstSeen": "2026-12-06",
+        "lastSeen": "2026-12-25"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
@@ -765,28 +781,12 @@
         "lastSeen": "2026-12-24"
       },
       {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
-        "count": 3,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-24"
-      },
-      {
-        "name": "Armenia",
-        "lat": 40,
-        "lng": 45,
-        "count": 3,
-        "firstSeen": "2026-12-06",
-        "lastSeen": "2026-12-23"
-      },
-      {
         "name": "Bahrain",
         "lat": 26,
         "lng": 50.5,
         "count": 3,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-22"
+        "lastSeen": "2026-12-25"
       },
       {
         "name": "Khasab, Musandam, Oman",
