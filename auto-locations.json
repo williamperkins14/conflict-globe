@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T03:19:22.407Z",
+  "generated": "2026-12-27T21:40:24.768Z",
   "conflicts": {
     "ukraine": [
       {
@@ -696,15 +696,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 27,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-27"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 18,
+        "count": 33,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-27"
       },
@@ -714,14 +706,6 @@
         "lng": 44.3939,
         "count": 18,
         "firstSeen": "2026-09-12",
-        "lastSeen": "2026-12-27"
-      },
-      {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 16,
-        "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-27"
       },
       {
@@ -741,12 +725,12 @@
         "lastSeen": "2026-12-22"
       },
       {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 9,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-23"
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 8,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-27"
       },
       {
         "name": "Safadasht, Esfahan, Iran",
@@ -765,6 +749,14 @@
         "lastSeen": "2026-12-25"
       },
       {
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
+        "count": 6,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-27"
+      },
+      {
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
@@ -779,6 +771,14 @@
         "count": 5,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-26"
+      },
+      {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 4,
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2026-12-27"
       },
       {
         "name": "Armenia",
