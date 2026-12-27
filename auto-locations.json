@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T21:12:36.841Z",
+  "generated": "2026-12-27T03:19:22.407Z",
   "conflicts": {
     "ukraine": [
       {
@@ -648,12 +648,12 @@
         "lastSeen": "2026-12-22"
       },
       {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 7,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-26"
+        "name": "Ethiopians",
+        "lat": 8,
+        "lng": 38,
+        "count": 6,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-27"
       },
       {
         "name": "Tawila, Shamal Darfur, Sudan",
@@ -664,12 +664,12 @@
         "lastSeen": "2026-12-16"
       },
       {
-        "name": "Ethiopians",
-        "lat": 8,
-        "lng": 38,
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
         "count": 3,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-26"
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-27"
       },
       {
         "name": "Darfur, Gharb Darfur, Sudan",
@@ -696,33 +696,33 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 34,
+        "count": 27,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-26"
+        "lastSeen": "2026-12-27"
       },
       {
         "name": "Iraq",
         "lat": 33,
         "lng": 44,
-        "count": 24,
+        "count": 18,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-26"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 20,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-26"
+        "lastSeen": "2026-12-27"
       },
       {
         "name": "Baghdad, Baghdad, Iraq",
         "lat": 33.3386,
         "lng": 44.3939,
-        "count": 16,
+        "count": 18,
         "firstSeen": "2026-09-12",
-        "lastSeen": "2026-12-26"
+        "lastSeen": "2026-12-27"
+      },
+      {
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
+        "count": 16,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-27"
       },
       {
         "name": "Shati, Khuzestan, Iran",
@@ -765,6 +765,14 @@
         "lastSeen": "2026-12-25"
       },
       {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 5,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-27"
+      },
+      {
         "name": "Bahrain",
         "lat": 26,
         "lng": 50.5,
@@ -779,14 +787,6 @@
         "count": 4,
         "firstSeen": "2026-12-06",
         "lastSeen": "2026-12-25"
-      },
-      {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 3,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-26"
       },
       {
         "name": "Qatari",
