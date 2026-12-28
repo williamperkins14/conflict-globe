@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T21:40:24.768Z",
+  "generated": "2026-12-28T03:50:07.461Z",
   "conflicts": {
     "ukraine": [
       {
@@ -653,7 +653,15 @@
         "lng": 38,
         "count": 6,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-27"
+        "lastSeen": "2026-12-28"
+      },
+      {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 6,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-28"
       },
       {
         "name": "Tawila, Shamal Darfur, Sudan",
@@ -662,14 +670,6 @@
         "count": 4,
         "firstSeen": "2026-12-16",
         "lastSeen": "2026-12-16"
-      },
-      {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 3,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-27"
       },
       {
         "name": "Darfur, Gharb Darfur, Sudan",
@@ -686,9 +686,9 @@
         "name": "Haitian",
         "lat": 19,
         "lng": -72.4167,
-        "count": 3,
+        "count": 5,
         "firstSeen": "2026-09-02",
-        "lastSeen": "2026-12-19"
+        "lastSeen": "2026-12-28"
       }
     ],
     "iran": [
@@ -696,9 +696,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 33,
+        "count": 23,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-27"
+        "lastSeen": "2026-12-28"
       },
       {
         "name": "Baghdad, Baghdad, Iraq",
@@ -725,12 +725,20 @@
         "lastSeen": "2026-12-22"
       },
       {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 8,
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 10,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-27"
+        "lastSeen": "2026-12-28"
+      },
+      {
+        "name": "Reko Diq, Balochistan, Pakistan",
+        "lat": 28.9764,
+        "lng": 62.4345,
+        "count": 8,
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-28"
       },
       {
         "name": "Safadasht, Esfahan, Iran",
@@ -741,28 +749,12 @@
         "lastSeen": "2026-12-22"
       },
       {
-        "name": "Reko Diq, Balochistan, Pakistan",
-        "lat": 28.9764,
-        "lng": 62.4345,
-        "count": 7,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-25"
-      },
-      {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 6,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-27"
-      },
-      {
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
-        "count": 5,
+        "count": 6,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-27"
+        "lastSeen": "2026-12-28"
       },
       {
         "name": "Bahrain",
@@ -773,12 +765,12 @@
         "lastSeen": "2026-12-26"
       },
       {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
         "count": 4,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2026-12-27"
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-28"
       },
       {
         "name": "Armenia",
@@ -789,44 +781,20 @@
         "lastSeen": "2026-12-25"
       },
       {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
         "count": 3,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-26"
+        "lastSeen": "2026-12-28"
       },
       {
-        "name": "Khasab, Musandam, Oman",
-        "lat": 26.1799,
-        "lng": 56.2477,
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
         "count": 3,
-        "firstSeen": "2026-12-12",
-        "lastSeen": "2026-12-14"
-      },
-      {
-        "name": "Sepah, Ilam, Iran",
-        "lat": 33.9037,
-        "lng": 46.0696,
-        "count": 3,
-        "firstSeen": "2026-12-14",
-        "lastSeen": "2026-12-14"
-      },
-      {
-        "name": "Kuwait City, Kuwait (General), Kuwait",
-        "lat": 29.3697,
-        "lng": 47.9783,
-        "count": 3,
-        "firstSeen": "2026-12-14",
-        "lastSeen": "2026-12-14"
-      },
-      {
-        "name": "Ali Al Salem Air Base, Kuwait (General), Kuwait",
-        "lat": 29.35,
-        "lng": 47.5211,
-        "count": 3,
-        "firstSeen": "2026-12-14",
-        "lastSeen": "2026-12-14"
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2026-12-28"
       },
       {
         "name": "Fujairah, Al Fujayrah, United Arab Emirates",
