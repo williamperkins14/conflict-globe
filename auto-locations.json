@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T22:56:18.337Z",
+  "generated": "2026-12-30T04:03:39.225Z",
   "conflicts": {
     "ukraine": [
       {
@@ -672,20 +672,12 @@
         "lastSeen": "2026-12-29"
       },
       {
-        "name": "Ethiopians",
-        "lat": 8,
-        "lng": 38,
-        "count": 6,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-29"
-      },
-      {
-        "name": "Tawila, Shamal Darfur, Sudan",
-        "lat": 13.5,
-        "lng": 24.9,
-        "count": 4,
-        "firstSeen": "2026-12-16",
-        "lastSeen": "2026-12-16"
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 5,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-30"
       },
       {
         "name": "Gallabat, Al Qa?Arif, Sudan",
@@ -696,12 +688,12 @@
         "lastSeen": "2026-12-28"
       },
       {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
+        "name": "Ethiopians",
+        "lat": 8,
+        "lng": 38,
         "count": 3,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-29"
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-30"
       },
       {
         "name": "Darfur, Gharb Darfur, Sudan",
@@ -736,9 +728,9 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 84,
+        "count": 49,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-29"
+        "lastSeen": "2026-12-30"
       },
       {
         "name": "Shati, Khuzestan, Iran",
@@ -760,17 +752,17 @@
         "name": "Iraq",
         "lat": 33,
         "lng": 44,
-        "count": 10,
+        "count": 13,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-29"
+        "lastSeen": "2026-12-30"
       },
       {
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
-        "count": 9,
+        "count": 8,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-29"
+        "lastSeen": "2026-12-30"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
