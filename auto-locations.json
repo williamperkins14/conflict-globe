@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T04:14:55.140Z",
+  "generated": "2026-12-31T13:39:30.962Z",
   "conflicts": {
     "ukraine": [
       {
@@ -640,12 +640,28 @@
     ],
     "sudan": [
       {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 16,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2026-12-31"
+      },
+      {
+        "name": "Ethiopians",
+        "lat": 8,
+        "lng": 38,
+        "count": 10,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-31"
+      },
+      {
         "name": "South Sudan",
         "lat": 8,
         "lng": 30,
-        "count": 8,
+        "count": 6,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-22"
+        "lastSeen": "2026-12-31"
       },
       {
         "name": "Blue Nile, An Nil Al Azraq, Sudan",
@@ -664,20 +680,12 @@
         "lastSeen": "2026-12-29"
       },
       {
-        "name": "Ethiopians",
-        "lat": 8,
-        "lng": 38,
-        "count": 5,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-30"
-      },
-      {
         "name": "Gedaref, Al Qa?Arif, Sudan",
         "lat": 14.0333,
         "lng": 35.4,
-        "count": 5,
+        "count": 4,
         "firstSeen": "2026-12-28",
-        "lastSeen": "2026-12-30"
+        "lastSeen": "2026-12-31"
       },
       {
         "name": "Gallabat, Al Qa?Arif, Sudan",
@@ -686,14 +694,6 @@
         "count": 4,
         "firstSeen": "2026-12-28",
         "lastSeen": "2026-12-28"
-      },
-      {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 3,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2026-12-30"
       },
       {
         "name": "Darfur, Gharb Darfur, Sudan",
@@ -728,7 +728,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 45,
+        "count": 67,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-31"
       },
@@ -749,6 +749,22 @@
         "lastSeen": "2026-12-22"
       },
       {
+        "name": "Saudi Arabia",
+        "lat": 25,
+        "lng": 45,
+        "count": 12,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-31"
+      },
+      {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 9,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2026-12-31"
+      },
+      {
         "name": "Reko Diq, Balochistan, Pakistan",
         "lat": 28.9764,
         "lng": 62.4345,
@@ -757,36 +773,20 @@
         "lastSeen": "2026-12-28"
       },
       {
-        "name": "Safadasht, Esfahan, Iran",
-        "lat": 33.2745,
-        "lng": 50.3911,
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
         "count": 7,
-        "firstSeen": "2026-12-20",
-        "lastSeen": "2026-12-22"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 6,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-30"
-      },
-      {
-        "name": "Saudi Arabia",
-        "lat": 25,
-        "lng": 45,
-        "count": 4,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-31"
       },
       {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 4,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-30"
+        "name": "Safadasht, Esfahan, Iran",
+        "lat": 33.2745,
+        "lng": 50.3911,
+        "count": 5,
+        "firstSeen": "2026-12-20",
+        "lastSeen": "2026-12-31"
       },
       {
         "name": "Khasab, Musandam, Oman",
@@ -805,9 +805,17 @@
         "lastSeen": "2026-12-30"
       },
       {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
+        "name": "Tabriz, Az¯Arbayjan-E Sharqi, Iran",
+        "lat": 38.08,
+        "lng": 46.2919,
+        "count": 4,
+        "firstSeen": "2026-12-31",
+        "lastSeen": "2026-12-31"
+      },
+      {
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
         "count": 3,
         "firstSeen": "2026-08-28",
         "lastSeen": "2026-12-31"
