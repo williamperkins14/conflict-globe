@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T04:33:31.787Z",
+  "generated": "2027-01-01T14:08:18.577Z",
   "conflicts": {
     "ukraine": [
       {
@@ -643,8 +643,16 @@
         "name": "Ethiopians",
         "lat": 8,
         "lng": 38,
-        "count": 7,
+        "count": 9,
         "firstSeen": "2026-08-28",
+        "lastSeen": "2027-01-01"
+      },
+      {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 7,
+        "firstSeen": "2026-08-31",
         "lastSeen": "2027-01-01"
       },
       {
@@ -670,14 +678,6 @@
         "count": 6,
         "firstSeen": "2026-12-29",
         "lastSeen": "2026-12-29"
-      },
-      {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 5,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2027-01-01"
       },
       {
         "name": "Gedaref, Al Qa?Arif, Sudan",
@@ -728,7 +728,15 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 38,
+        "count": 43,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2027-01-01"
+      },
+      {
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 15,
         "firstSeen": "2026-08-28",
         "lastSeen": "2027-01-01"
       },
@@ -753,22 +761,6 @@
         "lat": 25,
         "lng": 45,
         "count": 13,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-01"
-      },
-      {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
-        "count": 12,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-01"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 8,
         "firstSeen": "2026-08-28",
         "lastSeen": "2027-01-01"
       },
@@ -834,6 +826,14 @@
         "lng": 51.5333,
         "count": 4,
         "firstSeen": "2026-12-29",
+        "lastSeen": "2027-01-01"
+      },
+      {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 3,
+        "firstSeen": "2026-08-28",
         "lastSeen": "2027-01-01"
       },
       {
