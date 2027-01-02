@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T03:59:22.321Z",
+  "generated": "2027-01-02T12:46:40.748Z",
   "conflicts": {
     "ukraine": [
       {
@@ -640,14 +640,6 @@
     ],
     "sudan": [
       {
-        "name": "Sudan",
-        "lat": 16,
-        "lng": 30,
-        "count": 6,
-        "firstSeen": "2026-08-31",
-        "lastSeen": "2027-01-01"
-      },
-      {
         "name": "South Sudan",
         "lat": 8,
         "lng": 30,
@@ -696,6 +688,14 @@
         "lastSeen": "2026-12-28"
       },
       {
+        "name": "Sudan",
+        "lat": 16,
+        "lng": 30,
+        "count": 3,
+        "firstSeen": "2026-08-31",
+        "lastSeen": "2027-01-02"
+      },
+      {
         "name": "Darfur, Gharb Darfur, Sudan",
         "lat": 13.5,
         "lng": 23.5,
@@ -728,7 +728,7 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 206,
+        "count": 190,
         "firstSeen": "2026-08-28",
         "lastSeen": "2027-01-02"
       },
@@ -736,23 +736,23 @@
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
-        "count": 73,
+        "count": 107,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-02"
-      },
-      {
-        "name": "Mashhad, (Ir30), Iran",
-        "lat": 36.297,
-        "lng": 59.6062,
-        "count": 51,
-        "firstSeen": "2027-01-01",
         "lastSeen": "2027-01-02"
       },
       {
         "name": "Iraq",
         "lat": 33,
         "lng": 44,
-        "count": 47,
+        "count": 88,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Qatari",
+        "lat": 25.5,
+        "lng": 51.25,
+        "count": 62,
         "firstSeen": "2026-08-28",
         "lastSeen": "2027-01-02"
       },
@@ -760,24 +760,40 @@
         "name": "Kuwait",
         "lat": 29.5,
         "lng": 47.75,
-        "count": 34,
+        "count": 61,
         "firstSeen": "2026-08-28",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Bahrain",
+        "lat": 26,
+        "lng": 50.5,
+        "count": 41,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Mashhad, (Ir30), Iran",
+        "lat": 36.297,
+        "lng": 59.6062,
+        "count": 37,
+        "firstSeen": "2027-01-01",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Baghdad, Baghdad, Iraq",
+        "lat": 33.3386,
+        "lng": 44.3939,
+        "count": 37,
+        "firstSeen": "2026-09-12",
         "lastSeen": "2027-01-02"
       },
       {
         "name": "Dubai, Dubayy, United Arab Emirates",
         "lat": 25.2522,
         "lng": 55.28,
-        "count": 30,
+        "count": 34,
         "firstSeen": "2026-08-30",
-        "lastSeen": "2027-01-02"
-      },
-      {
-        "name": "Qatari",
-        "lat": 25.5,
-        "lng": 51.25,
-        "count": 28,
-        "firstSeen": "2026-08-28",
         "lastSeen": "2027-01-02"
       },
       {
@@ -789,28 +805,28 @@
         "lastSeen": "2027-01-02"
       },
       {
-        "name": "Shati, Khuzestan, Iran",
-        "lat": 31.6143,
-        "lng": 48.5643,
-        "count": 14,
-        "firstSeen": "2026-12-26",
-        "lastSeen": "2026-12-26"
-      },
-      {
-        "name": "Baghdad, Baghdad, Iraq",
-        "lat": 33.3386,
-        "lng": 44.3939,
-        "count": 14,
-        "firstSeen": "2026-09-12",
+        "name": "Doha, Ad Daw?Ah, Qatar",
+        "lat": 25.2867,
+        "lng": 51.5333,
+        "count": 18,
+        "firstSeen": "2026-12-29",
         "lastSeen": "2027-01-02"
       },
       {
         "name": "Jask, Hormozgan, Iran",
         "lat": 25.6439,
         "lng": 57.7744,
-        "count": 13,
+        "count": 15,
         "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22"
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Shati, Khuzestan, Iran",
+        "lat": 31.6143,
+        "lng": 48.5643,
+        "count": 14,
+        "firstSeen": "2026-12-26",
+        "lastSeen": "2026-12-26"
       },
       {
         "name": "Karbala, Hormozgan, Iran",
@@ -829,10 +845,26 @@
         "lastSeen": "2026-12-28"
       },
       {
+        "name": "Bandar Abbas, Hormozgan, Iran",
+        "lat": 27.1865,
+        "lng": 56.2808,
+        "count": 7,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Erbil, Liwa' Irbil, Iraq",
+        "lat": 36.1926,
+        "lng": 44.0106,
+        "count": 7,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
         "name": "Anbar, Sistan Va Baluchestan, Iran",
         "lat": 26.7908,
         "lng": 62.7736,
-        "count": 8,
+        "count": 5,
         "firstSeen": "2027-01-02",
         "lastSeen": "2027-01-02"
       },
@@ -877,6 +909,14 @@
         "lastSeen": "2027-01-02"
       },
       {
+        "name": "Basij, Fars, Iran",
+        "lat": 30.608,
+        "lng": 53.1874,
+        "count": 5,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
         "name": "Khasab, Musandam, Oman",
         "lat": 26.1799,
         "lng": 56.2477,
@@ -896,25 +936,9 @@
         "name": "Tabriz, Az¯Arbayjan-E Sharqi, Iran",
         "lat": 38.08,
         "lng": 46.2919,
-        "count": 4,
-        "firstSeen": "2026-12-31",
-        "lastSeen": "2026-12-31"
-      },
-      {
-        "name": "Doha, Ad Daw?Ah, Qatar",
-        "lat": 25.2867,
-        "lng": 51.5333,
-        "count": 4,
-        "firstSeen": "2026-12-29",
-        "lastSeen": "2027-01-01"
-      },
-      {
-        "name": "Bahrain",
-        "lat": 26,
-        "lng": 50.5,
         "count": 3,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2026-12-29"
+        "firstSeen": "2026-12-31",
+        "lastSeen": "2027-01-02"
       },
       {
         "name": "Fujairah, Al Fujayrah, United Arab Emirates",
@@ -944,6 +968,30 @@
         "name": "As Iran, Az¯Arbayjan-E Sharqi, Iran",
         "lat": 39.0251,
         "lng": 47.0697,
+        "count": 3,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Kerbala, Karbala', Iraq",
+        "lat": 32.5979,
+        "lng": 44.0165,
+        "count": 3,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Ras Laffan, Al Khawr, Qatar",
+        "lat": 25.9086,
+        "lng": 51.5783,
+        "count": 3,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Dammam, Ash Sharqiyah, Saudi Arabia",
+        "lat": 26.4344,
+        "lng": 50.1033,
         "count": 3,
         "firstSeen": "2027-01-02",
         "lastSeen": "2027-01-02"
