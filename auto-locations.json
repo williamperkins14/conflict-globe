@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T22:59:21.485Z",
+  "generated": "2027-01-02T03:59:22.321Z",
   "conflicts": {
     "ukraine": [
       {
@@ -728,25 +728,65 @@
         "name": "Iranian",
         "lat": 32,
         "lng": 53,
-        "count": 75,
+        "count": 206,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-01"
+        "lastSeen": "2027-01-02"
       },
       {
         "name": "Saudi Arabia",
         "lat": 25,
         "lng": 45,
-        "count": 32,
+        "count": 73,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-01"
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Mashhad, (Ir30), Iran",
+        "lat": 36.297,
+        "lng": 59.6062,
+        "count": 51,
+        "firstSeen": "2027-01-01",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Iraq",
+        "lat": 33,
+        "lng": 44,
+        "count": 47,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Kuwait",
+        "lat": 29.5,
+        "lng": 47.75,
+        "count": 34,
+        "firstSeen": "2026-08-28",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Dubai, Dubayy, United Arab Emirates",
+        "lat": 25.2522,
+        "lng": 55.28,
+        "count": 30,
+        "firstSeen": "2026-08-30",
+        "lastSeen": "2027-01-02"
       },
       {
         "name": "Qatari",
         "lat": 25.5,
         "lng": 51.25,
-        "count": 27,
+        "count": 28,
         "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-01"
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Karaj, Tehran, Iran",
+        "lat": 35.8355,
+        "lng": 51.0103,
+        "count": 23,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
       },
       {
         "name": "Shati, Khuzestan, Iran",
@@ -757,12 +797,28 @@
         "lastSeen": "2026-12-26"
       },
       {
+        "name": "Baghdad, Baghdad, Iraq",
+        "lat": 33.3386,
+        "lng": 44.3939,
+        "count": 14,
+        "firstSeen": "2026-09-12",
+        "lastSeen": "2027-01-02"
+      },
+      {
         "name": "Jask, Hormozgan, Iran",
         "lat": 25.6439,
         "lng": 57.7744,
         "count": 13,
         "firstSeen": "2026-12-22",
         "lastSeen": "2026-12-22"
+      },
+      {
+        "name": "Karbala, Hormozgan, Iran",
+        "lat": 25.7269,
+        "lng": 58.8531,
+        "count": 11,
+        "firstSeen": "2026-12-24",
+        "lastSeen": "2027-01-02"
       },
       {
         "name": "Reko Diq, Balochistan, Pakistan",
@@ -773,20 +829,12 @@
         "lastSeen": "2026-12-28"
       },
       {
-        "name": "Mashhad, (Ir30), Iran",
-        "lat": 36.297,
-        "lng": 59.6062,
+        "name": "Anbar, Sistan Va Baluchestan, Iran",
+        "lat": 26.7908,
+        "lng": 62.7736,
         "count": 8,
-        "firstSeen": "2027-01-01",
-        "lastSeen": "2027-01-01"
-      },
-      {
-        "name": "Baghdad, Baghdad, Iraq",
-        "lat": 33.3386,
-        "lng": 44.3939,
-        "count": 6,
-        "firstSeen": "2026-09-12",
-        "lastSeen": "2026-12-31"
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
       },
       {
         "name": "Safadasht, Esfahan, Iran",
@@ -803,6 +851,30 @@
         "count": 5,
         "firstSeen": "2027-01-01",
         "lastSeen": "2027-01-01"
+      },
+      {
+        "name": "Marivan, Kordestan, Iran",
+        "lat": 35.527,
+        "lng": 46.1763,
+        "count": 5,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Qazvin, Qazvin, Iran",
+        "lat": 36.2797,
+        "lng": 50.0049,
+        "count": 5,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
+      },
+      {
+        "name": "Ilam, Ilam, Iran",
+        "lat": 33.6374,
+        "lng": 46.4227,
+        "count": 5,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
       },
       {
         "name": "Khasab, Musandam, Oman",
@@ -837,30 +909,6 @@
         "lastSeen": "2027-01-01"
       },
       {
-        "name": "Dubai, Dubayy, United Arab Emirates",
-        "lat": 25.2522,
-        "lng": 55.28,
-        "count": 3,
-        "firstSeen": "2026-08-30",
-        "lastSeen": "2027-01-01"
-      },
-      {
-        "name": "Iraq",
-        "lat": 33,
-        "lng": 44,
-        "count": 3,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-01"
-      },
-      {
-        "name": "Kuwait",
-        "lat": 29.5,
-        "lng": 47.75,
-        "count": 3,
-        "firstSeen": "2026-08-28",
-        "lastSeen": "2027-01-01"
-      },
-      {
         "name": "Bahrain",
         "lat": 26,
         "lng": 50.5,
@@ -885,20 +933,20 @@
         "lastSeen": "2026-12-24"
       },
       {
-        "name": "Karbala, Hormozgan, Iran",
-        "lat": 25.7269,
-        "lng": 58.8531,
-        "count": 3,
-        "firstSeen": "2026-12-24",
-        "lastSeen": "2026-12-24"
-      },
-      {
         "name": "Shahed, Fars, Iran",
         "lat": 28.5934,
         "lng": 52.2295,
         "count": 3,
         "firstSeen": "2026-12-29",
         "lastSeen": "2026-12-29"
+      },
+      {
+        "name": "As Iran, Az¯Arbayjan-E Sharqi, Iran",
+        "lat": 39.0251,
+        "lng": 47.0697,
+        "count": 3,
+        "firstSeen": "2027-01-02",
+        "lastSeen": "2027-01-02"
       }
     ]
   },
